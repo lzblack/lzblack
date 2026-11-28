@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>BICKER</td><td>WRANGLE</td><td>SQUABBLE</td><td>COD</td></tr><tr><td>KNIFE</td><td>HAIR</td><td>SHORE</td><td>TREE</td></tr><tr><td>QUARREL</td><td>HAKE</td><td>RAZOR</td><td>PENCIL</td></tr><tr><td>BASS</td><td>DEAD</td><td>SOLE</td><td>NEEDLE</td></tr></table>
+<table><tr><td>LEAP</td><td>BOUND</td><td>UNDER</td><td>BACK</td></tr><tr><td>PLAY</td><td>BALDERDASH</td><td>SWING</td><td>SEESAW</td></tr><tr><td>CAMP</td><td>TWADDLE</td><td>HOP</td><td>SPRING</td></tr><tr><td>HOGWASH</td><td>SLIDE</td><td>DRIVEL</td><td>JUNGLE GYM</td></tr></table>
 
 </td><td valign="top">
 
