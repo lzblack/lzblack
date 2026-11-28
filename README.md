@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>考研</td><td>考试</td><td>读书</td><td>学费</td></tr><tr><td>学校</td><td>读音</td><td>学生</td><td>读者</td></tr><tr><td>考卷</td><td>教育</td><td>教室</td><td>学习</td></tr><tr><td>教材</td><td>教师</td><td>考场</td><td>读物</td></tr></table>
+<table><tr><td>站岗</td><td>躺下</td><td>坐牢</td><td>躺椅</td></tr><tr><td>爬虫</td><td>坐落</td><td>爬坡</td><td>躺倒</td></tr><tr><td>爬山</td><td>坐位</td><td>站长</td><td>坐车</td></tr><tr><td>站台</td><td>站立</td><td>躺平</td><td>爬行</td></tr></table>
 
 </td></tr></table>
 
