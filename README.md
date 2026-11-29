@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>站岗</td><td>躺下</td><td>坐牢</td><td>躺椅</td></tr><tr><td>爬虫</td><td>坐落</td><td>爬坡</td><td>躺倒</td></tr><tr><td>爬山</td><td>坐位</td><td>站长</td><td>坐车</td></tr><tr><td>站台</td><td>站立</td><td>躺平</td><td>爬行</td></tr></table>
+<table><tr><td>说话</td><td>讲话</td><td>听众</td><td>答应</td></tr><tr><td>答复</td><td>说服</td><td>答案</td><td>听说</td></tr><tr><td>听力</td><td>讲究</td><td>说法</td><td>说明</td></tr><tr><td>讲座</td><td>讲课</td><td>听课</td><td>答题</td></tr></table>
 
 </td></tr></table>
 
