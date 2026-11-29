@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>LEAP</td><td>BOUND</td><td>UNDER</td><td>BACK</td></tr><tr><td>PLAY</td><td>BALDERDASH</td><td>SWING</td><td>SEESAW</td></tr><tr><td>CAMP</td><td>TWADDLE</td><td>HOP</td><td>SPRING</td></tr><tr><td>HOGWASH</td><td>SLIDE</td><td>DRIVEL</td><td>JUNGLE GYM</td></tr></table>
+<table><tr><td>GROUND</td><td>SVELTE</td><td>NET</td><td>GUIDE</td></tr><tr><td>SNARE</td><td>BRICK</td><td>ROPE</td><td>SLIGHT</td></tr><tr><td>DUPE</td><td>REEF</td><td>LEAN</td><td>SLIP</td></tr><tr><td>HOODWINK</td><td>CLOVE</td><td>BOWLINE</td><td>LITHE</td></tr></table>
 
 </td><td valign="top">
 
