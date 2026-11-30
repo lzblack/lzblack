@@ -22,13 +22,13 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>GROUND</td><td>SVELTE</td><td>NET</td><td>GUIDE</td></tr><tr><td>SNARE</td><td>BRICK</td><td>ROPE</td><td>SLIGHT</td></tr><tr><td>DUPE</td><td>REEF</td><td>LEAN</td><td>SLIP</td></tr><tr><td>HOODWINK</td><td>CLOVE</td><td>BOWLINE</td><td>LITHE</td></tr></table>
+<table><tr><td>BLIND</td><td>GENOISE</td><td>STRINGENT</td><td>UNDER</td></tr><tr><td>BLOODED</td><td>RIGID</td><td>TURKEY</td><td>CHEESECAKE</td></tr><tr><td>BACK</td><td>BUNDT</td><td>SNAP</td><td>RING</td></tr><tr><td>AUSTERE</td><td>POUND</td><td>STERN</td><td>HEARTED</td></tr></table>
 
 </td><td valign="top">
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>说话</td><td>讲话</td><td>听众</td><td>答应</td></tr><tr><td>答复</td><td>说服</td><td>答案</td><td>听说</td></tr><tr><td>听力</td><td>讲究</td><td>说法</td><td>说明</td></tr><tr><td>讲座</td><td>讲课</td><td>听课</td><td>答题</td></tr></table>
+<table><tr><td>留学</td><td>找茬</td><td>放松</td><td>拿手</td></tr><tr><td>拿铁</td><td>放弃</td><td>找人</td><td>拿奖</td></tr><tr><td>拿捏</td><td>放假</td><td>找钱</td><td>留念</td></tr><tr><td>留言</td><td>留守</td><td>找事</td><td>放心</td></tr></table>
 
 </td></tr></table>
 
