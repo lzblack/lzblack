@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>BLIND</td><td>GENOISE</td><td>STRINGENT</td><td>UNDER</td></tr><tr><td>BLOODED</td><td>RIGID</td><td>TURKEY</td><td>CHEESECAKE</td></tr><tr><td>BACK</td><td>BUNDT</td><td>SNAP</td><td>RING</td></tr><tr><td>AUSTERE</td><td>POUND</td><td>STERN</td><td>HEARTED</td></tr></table>
+<table><tr><td>DROP</td><td>STOP</td><td>STRAY</td><td>STAR</td></tr><tr><td>LIBRA</td><td>MEANDER</td><td>ARIES</td><td>HOOK</td></tr><tr><td>FLYING</td><td>ROAM</td><td>ROAD</td><td>HAND</td></tr><tr><td>ROUND</td><td>CANCER</td><td>TAURUS</td><td>RAMBLE</td></tr></table>
 
 </td><td valign="top">
 
