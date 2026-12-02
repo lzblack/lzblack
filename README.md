@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>留学</td><td>找茬</td><td>放松</td><td>拿手</td></tr><tr><td>拿铁</td><td>放弃</td><td>找人</td><td>拿奖</td></tr><tr><td>拿捏</td><td>放假</td><td>找钱</td><td>留念</td></tr><tr><td>留言</td><td>留守</td><td>找事</td><td>放心</td></tr></table>
+<table><tr><td>种子</td><td>播音</td><td>收获</td><td>割爱</td></tr><tr><td>播放</td><td>播种</td><td>种田</td><td>收入</td></tr><tr><td>播出</td><td>收拾</td><td>种植</td><td>割麦</td></tr><tr><td>割肉</td><td>种地</td><td>割草</td><td>收费</td></tr></table>
 
 </td></tr></table>
 
