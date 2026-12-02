@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>DROP</td><td>STOP</td><td>STRAY</td><td>STAR</td></tr><tr><td>LIBRA</td><td>MEANDER</td><td>ARIES</td><td>HOOK</td></tr><tr><td>FLYING</td><td>ROAM</td><td>ROAD</td><td>HAND</td></tr><tr><td>ROUND</td><td>CANCER</td><td>TAURUS</td><td>RAMBLE</td></tr></table>
+<table><tr><td>CREEP</td><td>NICKEL</td><td>CLIMATE</td><td>FLORIN</td></tr><tr><td>UPPERCUT</td><td>JAB</td><td>EXCHANGE</td><td>GROAT</td></tr><tr><td>LOOSE</td><td>POCKET</td><td>HOOK</td><td>CROSS</td></tr><tr><td>DIME</td><td>SLINK</td><td>PROWL</td><td>SKULK</td></tr></table>
 
 </td><td valign="top">
 
