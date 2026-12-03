@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>煮开</td><td>煮饭</td><td>炒饭</td><td>炒股</td></tr><tr><td>炸弹</td><td>炒锅</td><td>炸鱼</td><td>炒菜</td></tr><tr><td>烤箱</td><td>烤鸭</td><td>煮面</td><td>烤肉</td></tr><tr><td>烤串</td><td>炸裂</td><td>煮熟</td><td>炸鸡</td></tr></table>
+<table><tr><td>洗衣</td><td>剥落</td><td>搅局</td><td>切实</td></tr><tr><td>剥壳</td><td>剥皮</td><td>切菜</td><td>搅动</td></tr><tr><td>切断</td><td>洗脸</td><td>洗碗</td><td>剥削</td></tr><tr><td>切记</td><td>搅拌</td><td>搅乱</td><td>洗澡</td></tr></table>
 
 </td></tr></table>
 
