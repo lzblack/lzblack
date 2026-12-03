@@ -22,13 +22,13 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>CREEP</td><td>NICKEL</td><td>CLIMATE</td><td>FLORIN</td></tr><tr><td>UPPERCUT</td><td>JAB</td><td>EXCHANGE</td><td>GROAT</td></tr><tr><td>LOOSE</td><td>POCKET</td><td>HOOK</td><td>CROSS</td></tr><tr><td>DIME</td><td>SLINK</td><td>PROWL</td><td>SKULK</td></tr></table>
+<table><tr><td>CARDIOLOGY</td><td>ONCOLOGY</td><td>LIME</td><td>CANDLE</td></tr><tr><td>GALLANT</td><td>FLIGHT</td><td>AUDACIOUS</td><td>SOCIO</td></tr><tr><td>DAUNTLESS</td><td>BIKE</td><td>UROLOGY</td><td>GREEN</td></tr><tr><td>NEUROLOGY</td><td>VALIANT</td><td>MOON</td><td>FOOT</td></tr></table>
 
 </td><td valign="top">
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>种子</td><td>播音</td><td>收获</td><td>割爱</td></tr><tr><td>播放</td><td>播种</td><td>种田</td><td>收入</td></tr><tr><td>播出</td><td>收拾</td><td>种植</td><td>割麦</td></tr><tr><td>割肉</td><td>种地</td><td>割草</td><td>收费</td></tr></table>
+<table><tr><td>煮开</td><td>煮饭</td><td>炒饭</td><td>炒股</td></tr><tr><td>炸弹</td><td>炒锅</td><td>炸鱼</td><td>炒菜</td></tr><tr><td>烤箱</td><td>烤鸭</td><td>煮面</td><td>烤肉</td></tr><tr><td>烤串</td><td>炸裂</td><td>煮熟</td><td>炸鸡</td></tr></table>
 
 </td></tr></table>
 
