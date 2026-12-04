@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>洗衣</td><td>剥落</td><td>搅局</td><td>切实</td></tr><tr><td>剥壳</td><td>剥皮</td><td>切菜</td><td>搅动</td></tr><tr><td>切断</td><td>洗脸</td><td>洗碗</td><td>剥削</td></tr><tr><td>切记</td><td>搅拌</td><td>搅乱</td><td>洗澡</td></tr></table>
+<table><tr><td>缝纫</td><td>换乘</td><td>穿插</td><td>换季</td></tr><tr><td>穿衣</td><td>脱口</td><td>脱离</td><td>换衣</td></tr><tr><td>缝合</td><td>脱下</td><td>换算</td><td>脱节</td></tr><tr><td>穿越</td><td>缝隙</td><td>缝衣</td><td>穿梭</td></tr></table>
 
 </td></tr></table>
 
