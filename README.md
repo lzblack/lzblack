@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>CARDIOLOGY</td><td>ONCOLOGY</td><td>LIME</td><td>CANDLE</td></tr><tr><td>GALLANT</td><td>FLIGHT</td><td>AUDACIOUS</td><td>SOCIO</td></tr><tr><td>DAUNTLESS</td><td>BIKE</td><td>UROLOGY</td><td>GREEN</td></tr><tr><td>NEUROLOGY</td><td>VALIANT</td><td>MOON</td><td>FOOT</td></tr></table>
+<table><tr><td>BUFFOON</td><td>GRASS</td><td>FILLETING</td><td>PITCH</td></tr><tr><td>DIMWIT</td><td>BOWIE</td><td>TWIT</td><td>PARING</td></tr><tr><td>FIELD</td><td>COURT</td><td>SHOULDER</td><td>NINCOMPOOP</td></tr><tr><td>RAZOR</td><td>ROTOR</td><td>DIAMOND</td><td>CLEAVER</td></tr></table>
 
 </td><td valign="top">
 
