@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>BUFFOON</td><td>GRASS</td><td>FILLETING</td><td>PITCH</td></tr><tr><td>DIMWIT</td><td>BOWIE</td><td>TWIT</td><td>PARING</td></tr><tr><td>FIELD</td><td>COURT</td><td>SHOULDER</td><td>NINCOMPOOP</td></tr><tr><td>RAZOR</td><td>ROTOR</td><td>DIAMOND</td><td>CLEAVER</td></tr></table>
+<table><tr><td>GLORIOUS</td><td>BLIZZARD</td><td>TYPHOON</td><td>CLOUD</td></tr><tr><td>CLAP</td><td>CAVE</td><td>HAILSTORM</td><td>STRUCK</td></tr><tr><td>BOLT</td><td>CRUMPLE</td><td>CYCLONE</td><td>BUCKLE</td></tr><tr><td>SUBLIME</td><td>MAJESTIC</td><td>RESPLENDENT</td><td>FOLD</td></tr></table>
 
 </td><td valign="top">
 
