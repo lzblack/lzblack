@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>缝纫</td><td>换乘</td><td>穿插</td><td>换季</td></tr><tr><td>穿衣</td><td>脱口</td><td>脱离</td><td>换衣</td></tr><tr><td>缝合</td><td>脱下</td><td>换算</td><td>脱节</td></tr><tr><td>穿越</td><td>缝隙</td><td>缝衣</td><td>穿梭</td></tr></table>
+<table><tr><td>飞奔</td><td>飞机</td><td>划分</td><td>游泳</td></tr><tr><td>飞速</td><td>骑行</td><td>骑马</td><td>骑手</td></tr><tr><td>游戏</td><td>游客</td><td>划定</td><td>划船</td></tr><tr><td>飞鸟</td><td>游行</td><td>划算</td><td>骑车</td></tr></table>
 
 </td></tr></table>
 
