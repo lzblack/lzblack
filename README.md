@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>飞奔</td><td>飞机</td><td>划分</td><td>游泳</td></tr><tr><td>飞速</td><td>骑行</td><td>骑马</td><td>骑手</td></tr><tr><td>游戏</td><td>游客</td><td>划定</td><td>划船</td></tr><tr><td>飞鸟</td><td>游行</td><td>划算</td><td>骑车</td></tr></table>
+<table><tr><td>夺命</td><td>捡起</td><td>捡钱</td><td>捡漏</td></tr><tr><td>抢劫</td><td>抢答</td><td>抢先</td><td>夺取</td></tr><tr><td>扔掉</td><td>夺冠</td><td>捡到</td><td>扔下</td></tr><tr><td>扔出</td><td>夺目</td><td>抢购</td><td>扔球</td></tr></table>
 
 </td></tr></table>
 
