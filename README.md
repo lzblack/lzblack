@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>GLORIOUS</td><td>BLIZZARD</td><td>TYPHOON</td><td>CLOUD</td></tr><tr><td>CLAP</td><td>CAVE</td><td>HAILSTORM</td><td>STRUCK</td></tr><tr><td>BOLT</td><td>CRUMPLE</td><td>CYCLONE</td><td>BUCKLE</td></tr><tr><td>SUBLIME</td><td>MAJESTIC</td><td>RESPLENDENT</td><td>FOLD</td></tr></table>
+<table><tr><td>PLAN</td><td>BOARD</td><td>STREAK</td><td>SHOW</td></tr><tr><td>PERSIAN</td><td>BEGUILE</td><td>CLOTH</td><td>SISAL</td></tr><tr><td>KILIM</td><td>PATCH</td><td>SHAG</td><td>SLUMP</td></tr><tr><td>RUN</td><td>ENTHRALL</td><td>ENCHANT</td><td>CAPTIVATE</td></tr></table>
 
 </td><td valign="top">
 
