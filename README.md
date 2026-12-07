@@ -22,13 +22,13 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>PLAN</td><td>BOARD</td><td>STREAK</td><td>SHOW</td></tr><tr><td>PERSIAN</td><td>BEGUILE</td><td>CLOTH</td><td>SISAL</td></tr><tr><td>KILIM</td><td>PATCH</td><td>SHAG</td><td>SLUMP</td></tr><tr><td>RUN</td><td>ENTHRALL</td><td>ENCHANT</td><td>CAPTIVATE</td></tr></table>
+<table><tr><td>BAT</td><td>MONARCH</td><td>DOOR</td><td>CLIP</td></tr><tr><td>DOVE</td><td>SWALLOWTAIL</td><td>TAUNT</td><td>JEER</td></tr><tr><td>SKIPPER</td><td>MOCK</td><td>LEFT</td><td>TEASE</td></tr><tr><td>SHOP</td><td>ADMIRAL</td><td>BEE</td><td>BOOK</td></tr></table>
 
 </td><td valign="top">
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>夺命</td><td>捡起</td><td>捡钱</td><td>捡漏</td></tr><tr><td>抢劫</td><td>抢答</td><td>抢先</td><td>夺取</td></tr><tr><td>扔掉</td><td>夺冠</td><td>捡到</td><td>扔下</td></tr><tr><td>扔出</td><td>夺目</td><td>抢购</td><td>扔球</td></tr></table>
+<table><tr><td>推动</td><td>推销</td><td>抱歉</td><td>拉面</td></tr><tr><td>踢腿</td><td>拉手</td><td>踢开</td><td>推广</td></tr><tr><td>拉链</td><td>踢球</td><td>抱团</td><td>抱怨</td></tr><tr><td>推荐</td><td>抱负</td><td>踢馆</td><td>拉近</td></tr></table>
 
 </td></tr></table>
 
