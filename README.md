@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>推动</td><td>推销</td><td>抱歉</td><td>拉面</td></tr><tr><td>踢腿</td><td>拉手</td><td>踢开</td><td>推广</td></tr><tr><td>拉链</td><td>踢球</td><td>抱团</td><td>抱怨</td></tr><tr><td>推荐</td><td>抱负</td><td>踢馆</td><td>拉近</td></tr></table>
+<table><tr><td>跌落</td><td>踩坑</td><td>摔碎</td><td>滑板</td></tr><tr><td>踩雷</td><td>滑冰</td><td>跌价</td><td>跌破</td></tr><tr><td>踩线</td><td>滑雪</td><td>摔跤</td><td>摔坏</td></tr><tr><td>摔倒</td><td>跌倒</td><td>踩点</td><td>滑梯</td></tr></table>
 
 </td></tr></table>
 
