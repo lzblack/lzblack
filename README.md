@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>BAT</td><td>MONARCH</td><td>DOOR</td><td>CLIP</td></tr><tr><td>DOVE</td><td>SWALLOWTAIL</td><td>TAUNT</td><td>JEER</td></tr><tr><td>SKIPPER</td><td>MOCK</td><td>LEFT</td><td>TEASE</td></tr><tr><td>SHOP</td><td>ADMIRAL</td><td>BEE</td><td>BOOK</td></tr></table>
+<table><tr><td>RIM</td><td>SUBSOIL</td><td>SINGLE</td><td>STRIP</td></tr><tr><td>BEDROCK</td><td>HARDPAN</td><td>BRIM</td><td>VERGE</td></tr><tr><td>PEEL</td><td>EDGE</td><td>TOPSOIL</td><td>MONO</td></tr><tr><td>FLAY</td><td>OZONE</td><td>DOUBLE</td><td>PARE</td></tr></table>
 
 </td><td valign="top">
 
