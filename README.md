@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>GUN</td><td>PROGRESS</td><td>HORSE</td><td>FLYING</td></tr><tr><td>FORGE</td><td>GOER</td><td>TIME TRIAL</td><td>COURSE</td></tr><tr><td>ADVANCE</td><td>ROLLING</td><td>STANDING</td><td>ENDURANCE</td></tr><tr><td>STEEPLECHASE</td><td>RELAY</td><td>TRACK</td><td>GAIN</td></tr></table>
+<table><tr><td>CONFINE</td><td>CAGE</td><td>TOOTH</td><td>MORTISE</td></tr><tr><td>HAND</td><td>OUT</td><td>FETTER</td><td>TUMBLER</td></tr><tr><td>SMITH</td><td>RESTRAIN</td><td>HAIR</td><td>CHERRY</td></tr><tr><td>DOWN</td><td>PADLOCK</td><td>JAW</td><td>DEADBOLT</td></tr></table>
 
 </td><td valign="top">
 
