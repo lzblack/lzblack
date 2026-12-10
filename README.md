@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>省力</td><td>赚钱</td><td>省钱</td><td>欠钱</td></tr><tr><td>省事</td><td>欠缺</td><td>省心</td><td>赚到</td></tr><tr><td>赚头</td><td>欠佳</td><td>赔偿</td><td>赔礼</td></tr><tr><td>赚取</td><td>欠债</td><td>赔钱</td><td>赔付</td></tr></table>
+<table><tr><td>编号</td><td>剪纸</td><td>编辑</td><td>剪辑</td></tr><tr><td>绣工</td><td>绣球</td><td>编织</td><td>织布</td></tr><tr><td>绣品</td><td>绣花</td><td>剪发</td><td>织机</td></tr><tr><td>织毛</td><td>织女</td><td>编写</td><td>剪刀</td></tr></table>
 
 </td></tr></table>
 
