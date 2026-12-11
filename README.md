@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>CONFINE</td><td>CAGE</td><td>TOOTH</td><td>MORTISE</td></tr><tr><td>HAND</td><td>OUT</td><td>FETTER</td><td>TUMBLER</td></tr><tr><td>SMITH</td><td>RESTRAIN</td><td>HAIR</td><td>CHERRY</td></tr><tr><td>DOWN</td><td>PADLOCK</td><td>JAW</td><td>DEADBOLT</td></tr></table>
+<table><tr><td>FISHEYE</td><td>LENS</td><td>IN</td><td>CLOSE</td></tr><tr><td>PRIME</td><td>DUTCH</td><td>TELEPHOTO</td><td>WIDE</td></tr><tr><td>GLANCE</td><td>GLIMPSE</td><td>PEEK</td><td>MEETING</td></tr><tr><td>LONG</td><td>SIGHT</td><td>MACRO</td><td>OUT</td></tr></table>
 
 </td><td valign="top">
 
