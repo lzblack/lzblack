@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>编号</td><td>剪纸</td><td>编辑</td><td>剪辑</td></tr><tr><td>绣工</td><td>绣球</td><td>编织</td><td>织布</td></tr><tr><td>绣品</td><td>绣花</td><td>剪发</td><td>织机</td></tr><tr><td>织毛</td><td>织女</td><td>编写</td><td>剪刀</td></tr></table>
+<table><tr><td>捶背</td><td>拍板</td><td>击中</td><td>拍照</td></tr><tr><td>击退</td><td>捶胸</td><td>敲击</td><td>捶打</td></tr><tr><td>捶腿</td><td>敲定</td><td>敲门</td><td>击球</td></tr><tr><td>拍摄</td><td>击败</td><td>敲打</td><td>拍手</td></tr></table>
 
 </td></tr></table>
 
