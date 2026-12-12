@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>捶背</td><td>拍板</td><td>击中</td><td>拍照</td></tr><tr><td>击退</td><td>捶胸</td><td>敲击</td><td>捶打</td></tr><tr><td>捶腿</td><td>敲定</td><td>敲门</td><td>击球</td></tr><tr><td>拍摄</td><td>击败</td><td>敲打</td><td>拍手</td></tr></table>
+<table><tr><td>快餐</td><td>邮政</td><td>送礼</td><td>邮件</td></tr><tr><td>邮局</td><td>快乐</td><td>寄托</td><td>快感</td></tr><tr><td>送货</td><td>快递</td><td>送餐</td><td>送别</td></tr><tr><td>寄信</td><td>邮票</td><td>寄宿</td><td>寄件</td></tr></table>
 
 </td></tr></table>
 
