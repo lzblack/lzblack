@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>VACILLATE</td><td>BULL</td><td>DITHER</td><td>WHIRL</td></tr><tr><td>GUARD</td><td>FALTER</td><td>WAVER</td><td>ROCK</td></tr><tr><td>HAMMERHEAD</td><td>MAKO</td><td>STRIKER</td><td>FORWARD</td></tr><tr><td>DEAD</td><td>NURSE</td><td>CENTER</td><td>CAR</td></tr></table>
+<table><tr><td>HATCH</td><td>ACCUMULATE</td><td>AMASS</td><td>DRIZZLE</td></tr><tr><td>COAT</td><td>SHOWER</td><td>GARNER</td><td>DOWNPOUR</td></tr><tr><td>FOREST</td><td>BOW</td><td>SQUALL</td><td>SPAWN</td></tr><tr><td>DELIVER</td><td>DROP</td><td>MUSTER</td><td>BEAR</td></tr></table>
 
 </td><td valign="top">
 
