@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>快餐</td><td>邮政</td><td>送礼</td><td>邮件</td></tr><tr><td>邮局</td><td>快乐</td><td>寄托</td><td>快感</td></tr><tr><td>送货</td><td>快递</td><td>送餐</td><td>送别</td></tr><tr><td>寄信</td><td>邮票</td><td>寄宿</td><td>寄件</td></tr></table>
+<table><tr><td>淋病</td><td>浇灌</td><td>漏水</td><td>浇花</td></tr><tr><td>灌溉</td><td>浇筑</td><td>漏气</td><td>灌录</td></tr><tr><td>漏电</td><td>淋漓</td><td>浇水</td><td>淋雨</td></tr><tr><td>淋浴</td><td>灌水</td><td>漏洞</td><td>灌篮</td></tr></table>
 
 </td></tr></table>
 
