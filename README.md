@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>HATCH</td><td>ACCUMULATE</td><td>AMASS</td><td>DRIZZLE</td></tr><tr><td>COAT</td><td>SHOWER</td><td>GARNER</td><td>DOWNPOUR</td></tr><tr><td>FOREST</td><td>BOW</td><td>SQUALL</td><td>SPAWN</td></tr><tr><td>DELIVER</td><td>DROP</td><td>MUSTER</td><td>BEAR</td></tr></table>
+<table><tr><td>HEADLOCK</td><td>POWER</td><td>NELSON</td><td>VISE-GRIP</td></tr><tr><td>HAND</td><td>CLENCH</td><td>ARMBAR</td><td>HAIR</td></tr><tr><td>FIRM</td><td>PINCH</td><td>SLEEPER</td><td>COMPRESS</td></tr><tr><td>CLAMP</td><td>LINEMAN</td><td>SLIP-JOINT</td><td>NEEDLE-NOSE</td></tr></table>
 
 </td><td valign="top">
 
