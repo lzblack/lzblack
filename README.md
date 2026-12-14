@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>淋病</td><td>浇灌</td><td>漏水</td><td>浇花</td></tr><tr><td>灌溉</td><td>浇筑</td><td>漏气</td><td>灌录</td></tr><tr><td>漏电</td><td>淋漓</td><td>浇水</td><td>淋雨</td></tr><tr><td>淋浴</td><td>灌水</td><td>漏洞</td><td>灌篮</td></tr></table>
+<table><tr><td>关键</td><td>挂科</td><td>关注</td><td>关系</td></tr><tr><td>堵车</td><td>挂钩</td><td>关门</td><td>锁定</td></tr><tr><td>锁屏</td><td>锁门</td><td>堵门</td><td>锁链</td></tr><tr><td>挂机</td><td>堵塞</td><td>挂号</td><td>堵住</td></tr></table>
 
 </td></tr></table>
 
