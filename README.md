@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>HEADLOCK</td><td>POWER</td><td>NELSON</td><td>VISE-GRIP</td></tr><tr><td>HAND</td><td>CLENCH</td><td>ARMBAR</td><td>HAIR</td></tr><tr><td>FIRM</td><td>PINCH</td><td>SLEEPER</td><td>COMPRESS</td></tr><tr><td>CLAMP</td><td>LINEMAN</td><td>SLIP-JOINT</td><td>NEEDLE-NOSE</td></tr></table>
+<table><tr><td>FREE</td><td>STRONG</td><td>PREVAIL</td><td>PERSIST</td></tr><tr><td>HOLD</td><td>ROOM</td><td>FOLKSTYLE</td><td>ARM</td></tr><tr><td>FREESTYLE</td><td>STRANGLE</td><td>BOX</td><td>ENDURE</td></tr><tr><td>CHOKE</td><td>WITHSTAND</td><td>SUMO</td><td>GRECO-ROMAN</td></tr></table>
 
 </td><td valign="top">
 
