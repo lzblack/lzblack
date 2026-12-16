@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>FREE</td><td>STRONG</td><td>PREVAIL</td><td>PERSIST</td></tr><tr><td>HOLD</td><td>ROOM</td><td>FOLKSTYLE</td><td>ARM</td></tr><tr><td>FREESTYLE</td><td>STRANGLE</td><td>BOX</td><td>ENDURE</td></tr><tr><td>CHOKE</td><td>WITHSTAND</td><td>SUMO</td><td>GRECO-ROMAN</td></tr></table>
+<table><tr><td>SNICKERDOODLE</td><td>GASH</td><td>SHATTER</td><td>SLASH</td></tr><tr><td>SHEET</td><td>MACAROON</td><td>CRUMBLE</td><td>CUTTER</td></tr><tr><td>JAR</td><td>SHORTBREAD</td><td>FRAGMENT</td><td>NICK</td></tr><tr><td>BISCOTTI</td><td>DISINTEGRATE</td><td>SLICE</td><td>DOUGH</td></tr></table>
 
 </td><td valign="top">
 
