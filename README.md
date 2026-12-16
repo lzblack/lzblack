@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>关键</td><td>挂科</td><td>关注</td><td>关系</td></tr><tr><td>堵车</td><td>挂钩</td><td>关门</td><td>锁定</td></tr><tr><td>锁屏</td><td>锁门</td><td>堵门</td><td>锁链</td></tr><tr><td>挂机</td><td>堵塞</td><td>挂号</td><td>堵住</td></tr></table>
+<table><tr><td>刮痧</td><td>晒黑</td><td>吹灭</td><td>扇子</td></tr><tr><td>吹风</td><td>吹奏</td><td>刮目</td><td>扇形</td></tr><tr><td>扇贝</td><td>扇风</td><td>晒单</td><td>刮风</td></tr><tr><td>吹牛</td><td>晒照</td><td>刮脸</td><td>晒干</td></tr></table>
 
 </td></tr></table>
 
