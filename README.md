@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>刮痧</td><td>晒黑</td><td>吹灭</td><td>扇子</td></tr><tr><td>吹风</td><td>吹奏</td><td>刮目</td><td>扇形</td></tr><tr><td>扇贝</td><td>扇风</td><td>晒单</td><td>刮风</td></tr><tr><td>吹牛</td><td>晒照</td><td>刮脸</td><td>晒干</td></tr></table>
+<table><tr><td>搔首</td><td>摸索</td><td>抓紧</td><td>抓住</td></tr><tr><td>摸底</td><td>捏造</td><td>抓手</td><td>摸清</td></tr><tr><td>摸鱼</td><td>捏把</td><td>抓捕</td><td>搔头</td></tr><tr><td>搔扰</td><td>捏合</td><td>捏脸</td><td>搔痒</td></tr></table>
 
 </td></tr></table>
 
