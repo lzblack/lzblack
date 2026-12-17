@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>搔首</td><td>摸索</td><td>抓紧</td><td>抓住</td></tr><tr><td>摸底</td><td>捏造</td><td>抓手</td><td>摸清</td></tr><tr><td>摸鱼</td><td>捏把</td><td>抓捕</td><td>搔头</td></tr><tr><td>搔扰</td><td>捏合</td><td>捏脸</td><td>搔痒</td></tr></table>
+<table><tr><td>摆摊</td><td>晃眼</td><td>摆设</td><td>晃动</td></tr><tr><td>摆脱</td><td>晃荡</td><td>摇摆</td><td>转移</td></tr><tr><td>摇滚</td><td>晃悠</td><td>转账</td><td>转发</td></tr><tr><td>转变</td><td>摇头</td><td>摇篮</td><td>摆动</td></tr></table>
 
 </td></tr></table>
 
