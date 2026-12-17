@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>SNICKERDOODLE</td><td>GASH</td><td>SHATTER</td><td>SLASH</td></tr><tr><td>SHEET</td><td>MACAROON</td><td>CRUMBLE</td><td>CUTTER</td></tr><tr><td>JAR</td><td>SHORTBREAD</td><td>FRAGMENT</td><td>NICK</td></tr><tr><td>BISCOTTI</td><td>DISINTEGRATE</td><td>SLICE</td><td>DOUGH</td></tr></table>
+<table><tr><td>ARCH</td><td>DRAG</td><td>TRIANGLE</td><td>DIAMOND</td></tr><tr><td>HOLE</td><td>SQUARE</td><td>KIMURA</td><td>CROSSFACE</td></tr><tr><td>HEAVE</td><td>CHAIR</td><td>OVAL</td><td>GUILLOTINE</td></tr><tr><td>PIT</td><td>BAND</td><td>HAUL</td><td>LURCH</td></tr></table>
 
 </td><td valign="top">
 
