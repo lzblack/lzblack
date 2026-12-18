@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>ARCH</td><td>DRAG</td><td>TRIANGLE</td><td>DIAMOND</td></tr><tr><td>HOLE</td><td>SQUARE</td><td>KIMURA</td><td>CROSSFACE</td></tr><tr><td>HEAVE</td><td>CHAIR</td><td>OVAL</td><td>GUILLOTINE</td></tr><tr><td>PIT</td><td>BAND</td><td>HAUL</td><td>LURCH</td></tr></table>
+<table><tr><td>SPIRAL</td><td>TOPSPIN</td><td>COIL</td><td>BACKSPIN</td></tr><tr><td>ROTINI</td><td>SALAD</td><td>BAKE</td><td>SLICE</td></tr><tr><td>FARFALLE</td><td>SIDESPIN</td><td>DISH</td><td>CONCHIGLIE</td></tr><tr><td>TWIST</td><td>CURL</td><td>MAKER</td><td>ORECCHIETTE</td></tr></table>
 
 </td><td valign="top">
 
