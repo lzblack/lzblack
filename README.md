@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>摆摊</td><td>晃眼</td><td>摆设</td><td>晃动</td></tr><tr><td>摆脱</td><td>晃荡</td><td>摇摆</td><td>转移</td></tr><tr><td>摇滚</td><td>晃悠</td><td>转账</td><td>转发</td></tr><tr><td>转变</td><td>摇头</td><td>摇篮</td><td>摆动</td></tr></table>
+<table><tr><td>喝水</td><td>咬合</td><td>吐字</td><td>吐槽</td></tr><tr><td>喝醉</td><td>喝彩</td><td>嚼劲</td><td>嚼烂</td></tr><tr><td>嚼碎</td><td>吐血</td><td>吐痰</td><td>咬紧</td></tr><tr><td>咬牙</td><td>咬字</td><td>嚼口</td><td>喝酒</td></tr></table>
 
 </td></tr></table>
 
