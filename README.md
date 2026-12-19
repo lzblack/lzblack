@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>SPIRAL</td><td>TOPSPIN</td><td>COIL</td><td>BACKSPIN</td></tr><tr><td>ROTINI</td><td>SALAD</td><td>BAKE</td><td>SLICE</td></tr><tr><td>FARFALLE</td><td>SIDESPIN</td><td>DISH</td><td>CONCHIGLIE</td></tr><tr><td>TWIST</td><td>CURL</td><td>MAKER</td><td>ORECCHIETTE</td></tr></table>
+<table><tr><td>DRAINED</td><td>LOCK</td><td>SUPPLY</td><td>RECUMBENT</td></tr><tr><td>DAISY</td><td>FOOD</td><td>RACK</td><td>LANE</td></tr><tr><td>BMX</td><td>WEARY</td><td>SPENT</td><td>FIXIE</td></tr><tr><td>KEY</td><td>PATH</td><td>HAGGARD</td><td>TANDEM</td></tr></table>
 
 </td><td valign="top">
 
