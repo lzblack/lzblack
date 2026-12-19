@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>喝水</td><td>咬合</td><td>吐字</td><td>吐槽</td></tr><tr><td>喝醉</td><td>喝彩</td><td>嚼劲</td><td>嚼烂</td></tr><tr><td>嚼碎</td><td>吐血</td><td>吐痰</td><td>咬紧</td></tr><tr><td>咬牙</td><td>咬字</td><td>嚼口</td><td>喝酒</td></tr></table>
+<table><tr><td>铺开</td><td>卷入</td><td>卷土</td><td>铺路</td></tr><tr><td>卷起</td><td>叠起</td><td>卷发</td><td>扯开</td></tr><tr><td>铺设</td><td>扯平</td><td>叠被</td><td>铺床</td></tr><tr><td>叠放</td><td>扯淡</td><td>扯皮</td><td>叠加</td></tr></table>
 
 </td></tr></table>
 
