@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>铺开</td><td>卷入</td><td>卷土</td><td>铺路</td></tr><tr><td>卷起</td><td>叠起</td><td>卷发</td><td>扯开</td></tr><tr><td>铺设</td><td>扯平</td><td>叠被</td><td>铺床</td></tr><tr><td>叠放</td><td>扯淡</td><td>扯皮</td><td>叠加</td></tr></table>
+<table><tr><td>迈步</td><td>迈向</td><td>跨界</td><td>踏步</td></tr><tr><td>跨国</td><td>蹦跳</td><td>蹦床</td><td>踏实</td></tr><tr><td>踏青</td><td>迈进</td><td>跨度</td><td>蹦迪</td></tr><tr><td>蹦出</td><td>跨越</td><td>迈入</td><td>踏入</td></tr></table>
 
 </td></tr></table>
 
