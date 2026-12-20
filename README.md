@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>DRAINED</td><td>LOCK</td><td>SUPPLY</td><td>RECUMBENT</td></tr><tr><td>DAISY</td><td>FOOD</td><td>RACK</td><td>LANE</td></tr><tr><td>BMX</td><td>WEARY</td><td>SPENT</td><td>FIXIE</td></tr><tr><td>KEY</td><td>PATH</td><td>HAGGARD</td><td>TANDEM</td></tr></table>
+<table><tr><td>STRESS</td><td>STROKE</td><td>AMPERSAND</td><td>ACCENTUATE</td></tr><tr><td>PERIOD</td><td>TRADE</td><td>UNDERSCORE</td><td>TILDE</td></tr><tr><td>BENCH</td><td>ELLIPSIS</td><td>DASH</td><td>POINT</td></tr><tr><td>EMPHASIZE</td><td>WATER</td><td>SEMICOLON</td><td>BOOK</td></tr></table>
 
 </td><td valign="top">
 
