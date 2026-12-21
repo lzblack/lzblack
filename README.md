@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>迈步</td><td>迈向</td><td>跨界</td><td>踏步</td></tr><tr><td>跨国</td><td>蹦跳</td><td>蹦床</td><td>踏实</td></tr><tr><td>踏青</td><td>迈进</td><td>跨度</td><td>蹦迪</td></tr><tr><td>蹦出</td><td>跨越</td><td>迈入</td><td>踏入</td></tr></table>
+<table><tr><td>闻香</td><td>舔狗</td><td>嗅探</td><td>尝鲜</td></tr><tr><td>闻风</td><td>嗅到</td><td>舔伤</td><td>闻名</td></tr><tr><td>闻讯</td><td>舔屏</td><td>嗅出</td><td>嗅觉</td></tr><tr><td>舔食</td><td>尝到</td><td>尝试</td><td>尝味</td></tr></table>
 
 </td></tr></table>
 
