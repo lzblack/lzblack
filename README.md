@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>STRESS</td><td>STROKE</td><td>AMPERSAND</td><td>ACCENTUATE</td></tr><tr><td>PERIOD</td><td>TRADE</td><td>UNDERSCORE</td><td>TILDE</td></tr><tr><td>BENCH</td><td>ELLIPSIS</td><td>DASH</td><td>POINT</td></tr><tr><td>EMPHASIZE</td><td>WATER</td><td>SEMICOLON</td><td>BOOK</td></tr></table>
+<table><tr><td>MOSS</td><td>SEED</td><td>STITCH</td><td>UP</td></tr><tr><td>DARN</td><td>CABLE</td><td>HOLDER</td><td>SEAM</td></tr><tr><td>MARKER</td><td>WELD</td><td>LINK</td><td>PATCH</td></tr><tr><td>COUNT</td><td>MEND</td><td>GARTER</td><td>KNOT</td></tr></table>
 
 </td><td valign="top">
 
