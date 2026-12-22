@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>闻香</td><td>舔狗</td><td>嗅探</td><td>尝鲜</td></tr><tr><td>闻风</td><td>嗅到</td><td>舔伤</td><td>闻名</td></tr><tr><td>闻讯</td><td>舔屏</td><td>嗅出</td><td>嗅觉</td></tr><tr><td>舔食</td><td>尝到</td><td>尝试</td><td>尝味</td></tr></table>
+<table><tr><td>新鲜</td><td>无法</td><td>多数</td><td>新手</td></tr><tr><td>有名</td><td>无论</td><td>无奈</td><td>多少</td></tr><tr><td>新年</td><td>有趣</td><td>新闻</td><td>无聊</td></tr><tr><td>有用</td><td>多余</td><td>多么</td><td>有效</td></tr></table>
 
 </td></tr></table>
 
