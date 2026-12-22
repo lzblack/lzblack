@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>MOSS</td><td>SEED</td><td>STITCH</td><td>UP</td></tr><tr><td>DARN</td><td>CABLE</td><td>HOLDER</td><td>SEAM</td></tr><tr><td>MARKER</td><td>WELD</td><td>LINK</td><td>PATCH</td></tr><tr><td>COUNT</td><td>MEND</td><td>GARTER</td><td>KNOT</td></tr></table>
+<table><tr><td>CHARMED</td><td>LOG</td><td>BLESSED</td><td>TOWER</td></tr><tr><td>FAVORED</td><td>ROCK</td><td>CRAPS</td><td>FARKLE</td></tr><tr><td>BAG</td><td>YAHTZEE</td><td>BREAD</td><td>ROLL</td></tr><tr><td>CUP</td><td>FORTUNATE</td><td>BACKGAMMON</td><td>DRUM</td></tr></table>
 
 </td><td valign="top">
 
