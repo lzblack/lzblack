@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>CHARMED</td><td>LOG</td><td>BLESSED</td><td>TOWER</td></tr><tr><td>FAVORED</td><td>ROCK</td><td>CRAPS</td><td>FARKLE</td></tr><tr><td>BAG</td><td>YAHTZEE</td><td>BREAD</td><td>ROLL</td></tr><tr><td>CUP</td><td>FORTUNATE</td><td>BACKGAMMON</td><td>DRUM</td></tr></table>
+<table><tr><td>DEFLECT</td><td>PICKET</td><td>IRON</td><td>SITTER</td></tr><tr><td>FLOOD</td><td>CHAIN-LINK</td><td>TOLL</td><td>EVADE</td></tr><tr><td>LYCH</td><td>POST</td><td>BARBED WIRE</td><td>SPLIT-RAIL</td></tr><tr><td>HEDGE</td><td>LINE</td><td>MENDING</td><td>DODGE</td></tr></table>
 
 </td><td valign="top">
 
