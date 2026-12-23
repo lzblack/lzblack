@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>新鲜</td><td>无法</td><td>多数</td><td>新手</td></tr><tr><td>有名</td><td>无论</td><td>无奈</td><td>多少</td></tr><tr><td>新年</td><td>有趣</td><td>新闻</td><td>无聊</td></tr><tr><td>有用</td><td>多余</td><td>多么</td><td>有效</td></tr></table>
+<table><tr><td>合作</td><td>全国</td><td>加速</td><td>全面</td></tr><tr><td>全力</td><td>合同</td><td>加热</td><td>全部</td></tr><tr><td>合法</td><td>加班</td><td>少量</td><td>加油</td></tr><tr><td>合适</td><td>少年</td><td>少数</td><td>少女</td></tr></table>
 
 </td></tr></table>
 
