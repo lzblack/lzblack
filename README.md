@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>DEFLECT</td><td>PICKET</td><td>IRON</td><td>SITTER</td></tr><tr><td>FLOOD</td><td>CHAIN-LINK</td><td>TOLL</td><td>EVADE</td></tr><tr><td>LYCH</td><td>POST</td><td>BARBED WIRE</td><td>SPLIT-RAIL</td></tr><tr><td>HEDGE</td><td>LINE</td><td>MENDING</td><td>DODGE</td></tr></table>
+<table><tr><td>MOOR</td><td>WOMAN</td><td>PLOUGH</td><td>MAN</td></tr><tr><td>POINT</td><td>ANCHOR</td><td>DELTA</td><td>DANFORTH</td></tr><tr><td>MUSHROOM</td><td>BOLT</td><td>LASH</td><td>EDITOR</td></tr><tr><td>PRODUCER</td><td>CLAMP</td><td>AGE</td><td>REPORTER</td></tr></table>
 
 </td><td valign="top">
 
