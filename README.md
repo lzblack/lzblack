@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>合作</td><td>全国</td><td>加速</td><td>全面</td></tr><tr><td>全力</td><td>合同</td><td>加热</td><td>全部</td></tr><tr><td>合法</td><td>加班</td><td>少量</td><td>加油</td></tr><tr><td>合适</td><td>少年</td><td>少数</td><td>少女</td></tr></table>
+<table><tr><td>行人</td><td>想念</td><td>分手</td><td>分数</td></tr><tr><td>行为</td><td>带走</td><td>想起</td><td>带领</td></tr><tr><td>带动</td><td>想法</td><td>想象</td><td>行程</td></tr><tr><td>分析</td><td>行动</td><td>带路</td><td>分开</td></tr></table>
 
 </td></tr></table>
 
