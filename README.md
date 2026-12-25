@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>行人</td><td>想念</td><td>分手</td><td>分数</td></tr><tr><td>行为</td><td>带走</td><td>想起</td><td>带领</td></tr><tr><td>带动</td><td>想法</td><td>想象</td><td>行程</td></tr><tr><td>分析</td><td>行动</td><td>带路</td><td>分开</td></tr></table>
+<table><tr><td>知道</td><td>知识</td><td>低级</td><td>知己</td></tr><tr><td>知名</td><td>高手</td><td>高中</td><td>高速</td></tr><tr><td>低头</td><td>明白</td><td>低调</td><td>明显</td></tr><tr><td>明天</td><td>高兴</td><td>低价</td><td>明星</td></tr></table>
 
 </td></tr></table>
 
