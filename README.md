@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>MOOR</td><td>WOMAN</td><td>PLOUGH</td><td>MAN</td></tr><tr><td>POINT</td><td>ANCHOR</td><td>DELTA</td><td>DANFORTH</td></tr><tr><td>MUSHROOM</td><td>BOLT</td><td>LASH</td><td>EDITOR</td></tr><tr><td>PRODUCER</td><td>CLAMP</td><td>AGE</td><td>REPORTER</td></tr></table>
+<table><tr><td>PLAIT</td><td>STOPPER</td><td>CONVOLUTED</td><td>SQUARE</td></tr><tr><td>GRANNY</td><td>CHIGNON</td><td>HITCH</td><td>SLIP</td></tr><tr><td>TANGLED</td><td>UPDO</td><td>BINDING</td><td>BEND</td></tr><tr><td>KNOTTY</td><td>INTRICATE</td><td>LOVE</td><td>BUN</td></tr></table>
 
 </td><td valign="top">
 
