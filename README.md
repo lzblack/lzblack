@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>知道</td><td>知识</td><td>低级</td><td>知己</td></tr><tr><td>知名</td><td>高手</td><td>高中</td><td>高速</td></tr><tr><td>低头</td><td>明白</td><td>低调</td><td>明显</td></tr><tr><td>明天</td><td>高兴</td><td>低价</td><td>明星</td></tr></table>
+<table><tr><td>前途</td><td>前提</td><td>去向</td><td>去处</td></tr><tr><td>去世</td><td>来电</td><td>去年</td><td>前进</td></tr><tr><td>来往</td><td>进入</td><td>进步</td><td>来自</td></tr><tr><td>进行</td><td>来回</td><td>前方</td><td>进展</td></tr></table>
 
 </td></tr></table>
 
