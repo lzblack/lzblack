@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>EARTHENWARE</td><td>FORGE</td><td>PIGEON</td><td>MOLD</td></tr><tr><td>PORCELAIN</td><td>INDOOR</td><td>MORE</td><td>STONE</td></tr><tr><td>HARD</td><td>SCULPT</td><td>FASHION</td><td>CLAY</td></tr><tr><td>STONEWARE</td><td>KAOLIN</td><td>POT</td><td>GRASS</td></tr></table>
+<table><tr><td>CHISEL</td><td>TORX</td><td>CHUCK</td><td>NOTCH</td></tr><tr><td>FLAT</td><td>PECKER</td><td>BEVEL</td><td>RABBET</td></tr><tr><td>CHAMFER</td><td>DOVETAIL</td><td>BUTT</td><td>MORTISE</td></tr><tr><td>LAND</td><td>SHED</td><td>CROSS</td><td>ALLEN</td></tr></table>
 
 </td><td valign="top">
 
