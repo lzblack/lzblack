@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>前途</td><td>前提</td><td>去向</td><td>去处</td></tr><tr><td>去世</td><td>来电</td><td>去年</td><td>前进</td></tr><tr><td>来往</td><td>进入</td><td>进步</td><td>来自</td></tr><tr><td>进行</td><td>来回</td><td>前方</td><td>进展</td></tr></table>
+<table><tr><td>外出</td><td>早安</td><td>外面</td><td>外卖</td></tr><tr><td>后来</td><td>早晨</td><td>后天</td><td>内地</td></tr><tr><td>后果</td><td>内容</td><td>后悔</td><td>早上</td></tr><tr><td>早饭</td><td>内部</td><td>外国</td><td>内心</td></tr></table>
 
 </td></tr></table>
 
