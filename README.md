@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>CHISEL</td><td>TORX</td><td>CHUCK</td><td>NOTCH</td></tr><tr><td>FLAT</td><td>PECKER</td><td>BEVEL</td><td>RABBET</td></tr><tr><td>CHAMFER</td><td>DOVETAIL</td><td>BUTT</td><td>MORTISE</td></tr><tr><td>LAND</td><td>SHED</td><td>CROSS</td><td>ALLEN</td></tr></table>
+<table><tr><td>LIFE</td><td>ASSAULT</td><td>CHARGE</td><td>FUEL</td></tr><tr><td>ALKALINE</td><td>RECHARGEABLE</td><td>NICAD</td><td>ACID</td></tr><tr><td>POWER</td><td>STRIKE</td><td>LITHIUM</td><td>BATTER</td></tr><tr><td>CHARGER</td><td>PACK</td><td>DRIVE</td><td>HIT</td></tr></table>
 
 </td><td valign="top">
 
