@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>LIFE</td><td>ASSAULT</td><td>CHARGE</td><td>FUEL</td></tr><tr><td>ALKALINE</td><td>RECHARGEABLE</td><td>NICAD</td><td>ACID</td></tr><tr><td>POWER</td><td>STRIKE</td><td>LITHIUM</td><td>BATTER</td></tr><tr><td>CHARGER</td><td>PACK</td><td>DRIVE</td><td>HIT</td></tr></table>
+<table><tr><td>ALERT</td><td>STOP</td><td>DOWN</td><td>PIT</td></tr><tr><td>TIP</td><td>BLOWER</td><td>DOOR</td><td>DOG</td></tr><tr><td>SLIDE</td><td>STEAM</td><td>NON</td><td>WARN</td></tr><tr><td>SIGNAL</td><td>FLAG</td><td>NOSE</td><td>FULL</td></tr></table>
 
 </td><td valign="top">
 
