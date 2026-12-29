@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>冷笑</td><td>轻视</td><td>冷淡</td><td>晚上</td></tr><tr><td>重视</td><td>冷水</td><td>冷静</td><td>重要</td></tr><tr><td>轻声</td><td>重新</td><td>晚年</td><td>轻松</td></tr><tr><td>轻易</td><td>重心</td><td>晚安</td><td>晚饭</td></tr></table>
+<table><tr><td>美丽</td><td>最好</td><td>美好</td><td>用途</td></tr><tr><td>近况</td><td>最近</td><td>用功</td><td>美梦</td></tr><tr><td>近代</td><td>最终</td><td>近处</td><td>用心</td></tr><tr><td>最后</td><td>美食</td><td>近年</td><td>用力</td></tr></table>
 
 </td></tr></table>
 
