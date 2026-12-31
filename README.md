@@ -22,13 +22,13 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>ALERT</td><td>STOP</td><td>DOWN</td><td>PIT</td></tr><tr><td>TIP</td><td>BLOWER</td><td>DOOR</td><td>DOG</td></tr><tr><td>SLIDE</td><td>STEAM</td><td>NON</td><td>WARN</td></tr><tr><td>SIGNAL</td><td>FLAG</td><td>NOSE</td><td>FULL</td></tr></table>
+<table><tr><td>SEPTUM</td><td>BRIDGE</td><td>ROUND</td><td>WORK</td></tr><tr><td>BUILDER</td><td>SEGMENTAL</td><td>POINTED</td><td>FLYING</td></tr><tr><td>RIDGE</td><td>SPAN</td><td>TRAVERSE</td><td>VAULT</td></tr><tr><td>MASTER</td><td>HEAD</td><td>STRADDLE</td><td>TIP</td></tr></table>
 
 </td><td valign="top">
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>美丽</td><td>最好</td><td>美好</td><td>用途</td></tr><tr><td>近况</td><td>最近</td><td>用功</td><td>美梦</td></tr><tr><td>近代</td><td>最终</td><td>近处</td><td>用心</td></tr><tr><td>最后</td><td>美食</td><td>近年</td><td>用力</td></tr></table>
+<table><tr><td>半夜</td><td>浅谈</td><td>浅尝</td><td>深夜</td></tr><tr><td>深度</td><td>半路</td><td>要点</td><td>深海</td></tr><tr><td>要命</td><td>要紧</td><td>浅显</td><td>半天</td></tr><tr><td>深处</td><td>半价</td><td>要求</td><td>浅色</td></tr></table>
 
 </td></tr></table>
 
