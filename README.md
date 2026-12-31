@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>半夜</td><td>浅谈</td><td>浅尝</td><td>深夜</td></tr><tr><td>深度</td><td>半路</td><td>要点</td><td>深海</td></tr><tr><td>要命</td><td>要紧</td><td>浅显</td><td>半天</td></tr><tr><td>深处</td><td>半价</td><td>要求</td><td>浅色</td></tr></table>
+<table><tr><td>远景</td><td>远处</td><td>湿润</td><td>慢跑</td></tr><tr><td>干净</td><td>湿气</td><td>远近</td><td>慢慢</td></tr><tr><td>干脆</td><td>慢车</td><td>慢速</td><td>远方</td></tr><tr><td>干燥</td><td>湿度</td><td>干活</td><td>湿透</td></tr></table>
 
 </td></tr></table>
 
