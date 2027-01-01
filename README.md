@@ -28,7 +28,7 @@
 
 [**中文**](https://connections.zhili.dev/?lang=zh)
 
-<table><tr><td>远景</td><td>远处</td><td>湿润</td><td>慢跑</td></tr><tr><td>干净</td><td>湿气</td><td>远近</td><td>慢慢</td></tr><tr><td>干脆</td><td>慢车</td><td>慢速</td><td>远方</td></tr><tr><td>干燥</td><td>湿度</td><td>干活</td><td>湿透</td></tr></table>
+<table><tr><td>紧密</td><td>紧迫</td><td>软件</td><td>硬币</td></tr><tr><td>松鼠</td><td>软弱</td><td>软化</td><td>紧张</td></tr><tr><td>硬件</td><td>紧急</td><td>松树</td><td>松散</td></tr><tr><td>松弛</td><td>硬化</td><td>软饮</td><td>硬盘</td></tr></table>
 
 </td></tr></table>
 
