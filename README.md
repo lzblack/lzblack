@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>SEPTUM</td><td>BRIDGE</td><td>ROUND</td><td>WORK</td></tr><tr><td>BUILDER</td><td>SEGMENTAL</td><td>POINTED</td><td>FLYING</td></tr><tr><td>RIDGE</td><td>SPAN</td><td>TRAVERSE</td><td>VAULT</td></tr><tr><td>MASTER</td><td>HEAD</td><td>STRADDLE</td><td>TIP</td></tr></table>
+<table><tr><td>GLIDE</td><td>FIGURE EIGHT</td><td>DRIFT</td><td>FLOAT</td></tr><tr><td>NOTE</td><td>CLEAT HITCH</td><td>CLOTH</td><td>BOWLINE</td></tr><tr><td>SHEET BEND</td><td>BILL</td><td>STOCK</td><td>WAFT</td></tr><tr><td>FISH</td><td>MAKER</td><td>BOAT</td><td>BOND</td></tr></table>
 
 </td><td valign="top">
 
