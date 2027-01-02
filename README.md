@@ -22,7 +22,7 @@
 
 [**English**](https://connections.zhili.dev/?lang=en)
 
-<table><tr><td>GLIDE</td><td>FIGURE EIGHT</td><td>DRIFT</td><td>FLOAT</td></tr><tr><td>NOTE</td><td>CLEAT HITCH</td><td>CLOTH</td><td>BOWLINE</td></tr><tr><td>SHEET BEND</td><td>BILL</td><td>STOCK</td><td>WAFT</td></tr><tr><td>FISH</td><td>MAKER</td><td>BOAT</td><td>BOND</td></tr></table>
+<table><tr><td>FRESCO</td><td>SCREEN</td><td>BRUSH</td><td>BALL</td></tr><tr><td>PALE</td><td>BLEACH</td><td>GOUACHE</td><td>FADE</td></tr><tr><td>TEMPERA</td><td>WORK</td><td>MASK</td><td>COAT</td></tr><tr><td>IMPASTO</td><td>VEIL</td><td>WANE</td><td>BOX</td></tr></table>
 
 </td><td valign="top">
 
